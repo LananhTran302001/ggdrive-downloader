@@ -1,0 +1,12 @@
+{
+    "datasets": [
+        {
+            "output_dir": "/path/to/the/output/directory",
+            "file_ids": [
+                "file1_id",
+                "file2_id",
+                "file3_id"
+            ]
+        }
+    ]
+}
